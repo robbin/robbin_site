@@ -1,3 +1,5 @@
+> **Note:** Archived historical repository (read-only). This 2013 Padrino/Ruby blog codebase is preserved as a historical reference alongside the ORM caching guide in [`webcache.md`](webcache.md) and is no longer maintained.
+
 # Robbin's website  
 
 <http://robbinfan.com>
